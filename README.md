@@ -85,7 +85,7 @@
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
         <a href="https://customcakestudio.infinityfreeapp.com"><img src="https://img.shields.io/badge/Live%20site-Visit-16A34A?style=flat-square" alt="Live site" /></a>
       </p>
-      <p>👥 With <a href="https://github.com/ubakraniya664-spec">Umang Bakraniya</a> and Trusha Garnara</p>
+      <p>👥 With <a href="https://github.com/ubakraniya664-spec">Umang Bakraniya</a> and <a href="https://github.com/tgarnara263-bot">Trusha Garnara</a></p>
     </td>
   </tr>
 </table>
