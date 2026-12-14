@@ -106,7 +106,7 @@
 ## 🤝 Connect with me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sinhatarun2006/"><img src="https://img.shields.io/badge/LinkedIn-Tarun%20Sinha-0A66C2?style=for-the-badge" alt="LinkedIn: Tarun Sinha" /></a>
+  <a href="https://www.linkedin.com/in/sinhatarun2006/"><img src="https://img.shields.io/badge/LinkedIn-Tarun%20Sinha-0A66C2?style=for-the-badge&labelColor=004182" alt="LinkedIn: Tarun Sinha" /></a>
 </p>
 
 <p align="center">
